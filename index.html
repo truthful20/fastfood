@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoe - Premium Fast Food Experience</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f97316',
+                        secondary: '#f59e0b'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-['Pacifico'] text-primary">Zoe</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Menu</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Order Online</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">About Us</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Order Now</button>
+                    <button class="md:hidden w-8 h-8 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen bg-cover bg-center bg-no-repeat" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20fast%20food%20restaurant%20interior%20with%20delicious%20gourmet%20burgers%20and%20fresh%20ingredients%20displayed%20on%20wooden%20tables%2C%20warm%20lighting%2C%20contemporary%20design%20with%20orange%20accents%2C%20professional%20food%20photography%2C%20clean%20minimalist%20background%2C%20appetizing%20presentation&width=1920&height=1080&seq=hero1&orientation=landscape')">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative z-10 w-full h-full flex items-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-2xl">
+                    <h2 class="text-5xl md:text-6xl font-bold text-white mb-6">Fresh, Fast & Delicious</h2>
+                    <p class="text-xl text-white mb-8 opacity-90">Experience premium fast food with fresh ingredients, bold flavors, and lightning-fast service. Every bite tells a story of quality and passion.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-orange-600 transition-colors text-lg font-semibold whitespace-nowrap">Order Now</button>
+                        <button class="bg-white text-gray-900 px-8 py-4 !rounded-button hover:bg-gray-50 transition-colors text-lg font-semibold whitespace-nowrap">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Order Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Quick Order Categories</h3>
+                <p class="text-lg text-gray-600">Choose your favorite category and start ordering</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Gourmet%20beef%20burger%20with%20fresh%20lettuce%20tomato%20and%20cheese%20on%20sesame%20bun%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation%2C%20high%20quality%20ingredients&width=400&height=400&seq=burger1&orientation=squarish')"></div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Burgers</h4>
+                    <p class="text-gray-600 mb-4">Premium beef and chicken burgers</p>
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Order Now</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Golden%20crispy%20french%20fries%20in%20paper%20cone%20with%20seasoning%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation%2C%20restaurant%20quality&width=400&height=400&seq=fries1&orientation=squarish')"></div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Sides</h4>
+                    <p class="text-gray-600 mb-4">Crispy fries and delicious sides</p>
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Order Now</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Refreshing%20cold%20beverages%20in%20glass%20cups%20with%20ice%20and%20straws%2C%20colorful%20drinks%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation&width=400&height=400&seq=drinks1&orientation=squarish')"></div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Beverages</h4>
+                    <p class="text-gray-600 mb-4">Fresh drinks and smoothies</p>
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Order Now</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Delicious%20chocolate%20dessert%20with%20fresh%20berries%20and%20cream%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation%2C%20restaurant%20quality&width=400&height=400&seq=dessert1&orientation=squarish')"></div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Desserts</h4>
+                    <p class="text-gray-600 mb-4">Sweet treats and desserts</p>
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Order Now</button>
+                </div>
+            </div>
+            <div class="bg-gradient-to-r from-primary to-secondary rounded-xl p-6 text-center text-white">
+                <h4 class="text-2xl font-bold mb-2">Special Deal: 20% Off Your First Order!</h4>
+                <p class="text-lg opacity-90">Use code WELCOME20 at checkout</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Items -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Our Bestsellers</h3>
+                <p class="text-lg text-gray-600">Try our most popular dishes loved by thousands</p>
+            </div>
+            <div class="overflow-x-auto">
+                <div class="flex space-x-6 pb-4" style="width: max-content;">
+                    <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow w-80 flex-shrink-0">
+                        <div class="h-48 bg-cover bg-center rounded-t-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Premium%20double%20cheeseburger%20with%20bacon%20lettuce%20tomato%20and%20special%20sauce%2C%20gourmet%20fast%20food%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation&width=320&height=240&seq=featured1&orientation=landscape')"></div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Zoe's Signature Burger</h4>
+                            <p class="text-gray-600 mb-4">Double beef patty with cheese, bacon, and our special sauce</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">$12.99</span>
+                                <button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow w-80 flex-shrink-0">
+                        <div class="h-48 bg-cover bg-center rounded-t-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Crispy%20chicken%20sandwich%20with%20fresh%20lettuce%20and%20mayo%20on%20brioche%20bun%2C%20gourmet%20fast%20food%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation&width=320&height=240&seq=featured2&orientation=landscape')"></div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Crispy Chicken Deluxe</h4>
+                            <p class="text-gray-600 mb-4">Crispy chicken breast with fresh lettuce and creamy mayo</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">$10.99</span>
+                                <button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow w-80 flex-shrink-0">
+                        <div class="h-48 bg-cover bg-center rounded-t-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Loaded%20nachos%20with%20cheese%20sauce%20guacamole%20and%20jalape%C3%B1os%2C%20gourmet%20fast%20food%20appetizer%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation&width=320&height=240&seq=featured3&orientation=landscape')"></div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Loaded Nachos Supreme</h4>
+                            <p class="text-gray-600 mb-4">Crispy nachos with cheese, guacamole, and jalapeños</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">$8.99</span>
+                                <button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow w-80 flex-shrink-0">
+                        <div class="h-48 bg-cover bg-center rounded-t-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Fresh%20fruit%20smoothie%20bowl%20with%20berries%20and%20granola%20toppings%2C%20healthy%20fast%20food%20option%2C%20professional%20food%20photography%2C%20clean%20white%20background%2C%20appetizing%20presentation&width=320&height=240&seq=featured4&orientation=landscape')"></div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Berry Blast Smoothie</h4>
+                            <p class="text-gray-600 mb-4">Fresh mixed berries with yogurt and granola</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">$6.99</span>
+                                <button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Preview -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6">Our Story</h3>
+                    <p class="text-lg text-gray-600 mb-6">Founded in 2018, Zoe started with a simple mission: to serve fresh, high-quality fast food that doesn't compromise on taste or nutrition. We believe that fast food can be both delicious and healthy.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center">
+                                <i class="ri-leaf-line text-primary text-xl"></i>
+                            </div>
+                            <span class="ml-3 text-gray-700">Fresh ingredients sourced daily</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center">
+                                <i class="ri-time-line text-primary text-xl"></i>
+                            </div>
+                            <span class="ml-3 text-gray-700">Made to order in under 5 minutes</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center">
+                                <i class="ri-heart-line text-primary text-xl"></i>
+                            </div>
+                            <span class="ml-3 text-gray-700">Crafted with love and passion</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-96 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20fast%20food%20restaurant%20kitchen%20with%20chefs%20preparing%20fresh%20food%2C%20clean%20professional%20environment%2C%20stainless%20steel%20equipment%2C%20team%20working%20together%2C%20warm%20lighting&width=600&height=400&seq=about1&orientation=landscape')"></div>
+            </div>
+            
+            <!-- Customer Testimonials -->
+            <div class="mt-16">
+                <h4 class="text-2xl font-bold text-gray-900 text-center mb-8">What Our Customers Say</h4>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-semibold">
+                                S
+                            </div>
+                            <div class="ml-4">
+                                <h5 class="font-semibold text-gray-900">Sarah Johnson</h5>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"Best fast food experience I've ever had! The ingredients are so fresh and the service is lightning fast."</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-semibold">
+                                M
+                            </div>
+                            <div class="ml-4">
+                                <h5 class="font-semibold text-gray-900">Michael Chen</h5>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"Zoe's has completely changed my perspective on fast food. Healthy, delicious, and incredibly convenient!"</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-semibold">
+                                E
+                            </div>
+                            <div class="ml-4">
+                                <h5 class="font-semibold text-gray-900">Emily Rodriguez</h5>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"The quality is outstanding and the delivery is always on time. My go-to place for lunch!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Information -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Order Information</h3>
+                <p class="text-lg text-gray-600">Everything you need to know about ordering</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-truck-line text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Delivery & Pickup</h4>
+                    <p class="text-gray-600">Free delivery on orders over $25 or pickup in-store</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-time-line text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Delivery Time</h4>
+                    <p class="text-gray-600">15-25 minutes average delivery time</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-money-dollar-circle-line text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Minimum Order</h4>
+                    <p class="text-gray-600">$15 minimum for delivery orders</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-map-pin-line text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Service Area</h4>
+                    <p class="text-gray-600">5-mile radius from our location</p>
+                </div>
+            </div>
+            
+            <!-- Service Area Map -->
+            <div class="mt-12">
+                <h4 class="text-2xl font-bold text-gray-900 text-center mb-8">Our Service Area</h4>
+                <div class="h-96 bg-cover bg-center rounded-xl" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png')"></div>
+            </div>
+            
+            <!-- Payment Methods -->
+            <div class="mt-12">
+                <h4 class="text-2xl font-bold text-gray-900 text-center mb-8">Payment Methods</h4>
+                <div class="flex justify-center items-center space-x-8">
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <i class="ri-visa-fill text-4xl text-blue-600"></i>
+                    </div>
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <i class="ri-mastercard-fill text-4xl text-red-600"></i>
+                    </div>
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <i class="ri-paypal-fill text-4xl text-blue-500"></i>
+                    </div>
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <i class="ri-apple-fill text-4xl text-gray-900"></i>
+                    </div>
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <i class="ri-google-fill text-4xl text-blue-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-2xl font-['Pacifico'] text-primary mb-4">Zoe</h5>
+                    <p class="text-gray-400 mb-4">Fresh, fast, and delicious food delivered to your doorstep.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-facebook-fill text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-twitter-fill text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-instagram-fill text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="text-lg font-semibold mb-4">Quick Links</h6>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Menu</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Order Online</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="text-lg font-semibold mb-4">Contact Info</h6>
+                    <div class="space-y-2 text-gray-400">
+                        <p class="flex items-center">
+                            <i class="ri-map-pin-line mr-2"></i>
+                            123 Food Street, Downtown, NY 10001
+                        </p>
+                        <p class="flex items-center">
+                            <i class="ri-phone-line mr-2"></i>
+                            (555) 123-4567
+                        </p>
+                        <p class="flex items-center">
+                            <i class="ri-mail-line mr-2"></i>
+                            hello@zoefastfood.com
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="text-lg font-semibold mb-4">Operating Hours</h6>
+                    <div class="space-y-2 text-gray-400">
+                        <p>Monday - Thursday: 10:00 AM - 10:00 PM</p>
+                        <p>Friday - Saturday: 10:00 AM - 11:00 PM</p>
+                        <p>Sunday: 11:00 AM - 9:00 PM</p>
+                    </div>
+                    <div class="mt-6">
+                        <h6 class="text-lg font-semibold mb-2">Newsletter</h6>
+                        <div class="flex">
+                            <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 rounded-l-button bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:border-primary">
+                            <button class="bg-primary px-4 py-2 rounded-r-button hover:bg-orange-600 transition-colors whitespace-nowrap">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">&copy; 2024 Zoe Fast Food. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Cart Icon -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="bg-primary text-white w-14 h-14 rounded-full shadow-lg hover:bg-orange-600 transition-colors flex items-center justify-center">
+            <i class="ri-shopping-cart-line text-xl"></i>
+            <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs w-6 h-6 rounded-full flex items-center justify-center">3</span>
+        </button>
+    </div>
+
+    <script id="mobile-menu">
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('.md\\:hidden button');
+            const nav = document.querySelector('nav');
+            
+            menuButton.addEventListener('click', function() {
+                nav.classList.toggle('hidden');
+                nav.classList.toggle('absolute');
+                nav.classList.toggle('top-16');
+                nav.classList.toggle('left-0');
+                nav.classList.toggle('right-0');
+                nav.classList.toggle('bg-white');
+                nav.classList.toggle('shadow-lg');
+                nav.classList.toggle('p-4');
+                nav.classList.toggle('flex-col');
+                nav.classList.toggle('space-y-4');
+            });
+        });
+    </script>
+
+    <script id="featured-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const scrollContainer = document.querySelector('.overflow-x-auto > div');
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+
+            scrollContainer.addEventListener('mousedown', (e) => {
+                isDown = true;
+                startX = e.pageX - scrollContainer.offsetLeft;
+                scrollLeft = scrollContainer.scrollLeft;
+            });
+
+            scrollContainer.addEventListener('mouseleave', () => {
+                isDown = false;
+            });
+
+            scrollContainer.addEventListener('mouseup', () => {
+                isDown = false;
+            });
+
+            scrollContainer.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - scrollContainer.offsetLeft;
+                const walk = (x - startX) * 2;
+                scrollContainer.scrollLeft = scrollLeft - walk;
+            });
+        });
+    </script>
+
+    <script id="cart-counter">
+        document.addEventListener('DOMContentLoaded', function() {
+            const addToCartButtons = document.querySelectorAll('button:contains("Add to Cart")');
+            const cartCounter = document.querySelector('.fixed .bg-red-500');
+            let cartCount = 3;
+
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    cartCount++;
+                    cartCounter.textContent = cartCount;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
